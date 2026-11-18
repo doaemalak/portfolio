@@ -1,6 +1,12 @@
 const Projects = () => {
   const projects = [
     {
+      title: "Stage d'été — Mizan, assistant juridique marocain",
+      tech: ['LangGraph', 'Qdrant', 'BGE-M3', 'Ollama', 'FastAPI', 'n8n'],
+      desc: "RAG local et bilingue (français / arabe) sur le Code Pénal, le Code de Procédure Pénale et le Code de la Route : recherche hybride, reranker, refus hors périmètre et citations vérifiées. Démo en ligne disponible.",
+      link: 'https://doaemalak.github.io/demo/mizan/',
+    },
+    {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",

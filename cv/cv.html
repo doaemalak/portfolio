@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Doae Malak Moumen</title>
+    <!-- Source du CV. Export PDF : python tools/build_cv.py
+         (écrit portfolio-html/assets/CV_Doae_Malak_Moumen.pdf) -->
+    <style>
+        @page { size: A4; margin: 30px 34px; }
+        header { position: relative; }
+        .qr { position: absolute; top: 0; right: 0; width: 64px; text-align: center; font-size: 6.5pt; color: #444; text-decoration: none; }
+        .qr img { width: 64px; height: 64px; display: block; }
+        .job-item { margin-bottom: 4px; }
+        .job-header { break-after: avoid; }
+        li { margin-bottom: 3px !important; }
+        ul { margin-top: 6px; margin-bottom: 8px; }
+        h2 { margin-top: 12px; }
+        p { margin: 6px 0; }
+    </style>
+    <style>
+        /* Configuration générale pour l'ATS et l'impression */
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif; /* Polices standard lues par les ATS */
+            color: #000000; /* Noir pur */
+            background: #ffffff;
+            margin: 0;
+            padding: 40px;
+            line-height: 1.4;
+            font-size: 11pt;
+        }
+
+        /* En-tête */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 24pt;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .title {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .contact {
+            font-size: 10pt;
+            margin-top: 10px;
+        }
+
+        .contact a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 14pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #000000;
+            margin-bottom: 10px;
+            padding-bottom: 2px;
+        }
+
+        /* Items de liste */
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* Détails des expériences */
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .job-title {
+            font-weight: bold;
+        }
+
+        .company {
+            font-style: italic;
+        }
+
+        .date {
+            font-style: italic;
+        }
+
+        /* Compétences en liste simple */
+        .skills-list {
+            display: block;
+        }
+        
+        .skills-list span {
+            margin-right: 15px;
+        }
+
+        /* Configuration pour l'impression PDF */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Moumen Doae Malak</h1>
+        <div class="title">Data Science & Intelligence Artificielle</div>
+        <div class="contact">
+            <span><a href="mailto:douae.malak05@gmail.com">douae.malak05@gmail.com</a></span> |
+            <span><a href="https://www.linkedin.com/in/doae-malak-719298297">LinkedIn</a></span> |
+            <span><a href="https://github.com/doaemalak">GitHub</a></span> |
+            <span><a href="https://doaemalak.github.io">Portfolio</a></span>
+        </div>
+        <a class="qr" href="https://doaemalak.github.io"><img src="../qr-code/qr-portfolio.png" alt="QR code vers le portfolio">Mon portfolio</a>
+    </header>
+
+    <section>
+        <h2>Profil Professionnel</h2>
+        <p>
+            <!-- Étudiante en Ingénierie Informatique passionnée par le développement logiciel et l'IA générative. Expertise hybride en développement Fullstack (Java, .NET, PHP) et intégration d'agents IA (RAG, LLM locaux). À la recherche d'un stage pour appliquer mes compétences en architecture logicielle et data science. -->
+             Étudiante en Ingénierie Informatique spécialisée en Data Science & Intelligence Artificielle. Passionnée par l’exploitation des données et l’IA générative, je maîtrise le cycle complet de la donnée, de l'analyse statistique au déploiement de modèles de Machine Learning et de Deep Learning. Mon expertise inclut la conception d'agents IA innovants (RAG, LLM locaux) et le développement de solutions logicielles robustes. Je recherche un stage stimulant pour appliquer mes compétences analytiques et techniques à des problématiques complexes de Data Science.
+        </p>
+    </section>
+
+    <section>
+        <h2>Compétences Techniques</h2>
+        <div class="skills-list">
+            <strong>Langages :</strong> Java, C#, .NET, PHP, Python, C/C++, XML
+            <br><br>
+            <strong>IA & Data :</strong> Machine Learning, Deep Learning, Agents IA, RAG, LangGraph, Ollama, NumPy, Pandas, Scikit-learn
+            <br><br>
+            <strong>Bases de Données :</strong> MySQL, NoSQL, PL/SQL, T-SQL, Qdrant, ChromaDB
+            <br><br>
+            <strong>Outils & DevOps :</strong> Git, GitHub, Docker, Unix/Linux, API REST (FastAPI), n8n
+        </div>
+    </section>
+
+    <section>
+        <h2>Expérience & Projets</h2>
+
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">Stage d'été IA – Mizan, assistant juridique marocain (RAG local)</span>
+                <span class="date">01-07-2026 au 30-09-2026</span>
+            </div>
+            <div class="company">BeeNet – <a href="https://doaemalak.github.io/demo/mizan/" style="color:#000">démo en ligne</a></div>
+            <ul>
+                <li>Assistant de questions-réponses sur le Code Pénal, le Code de Procédure Pénale et le Code de la Route, en français et en arabe, à l'écrit, à l'oral (Whisper) ou à partir d'une photo (OCR, vision).</li>
+                <li>RAG hybride bilingue : vecteurs BGE-M3 dans Qdrant et BM25 fusionnés par rang réciproque, reclassement par cross-encodeur BGE-reranker-v2-m3, génération Qwen 2.5 via Ollama, entièrement hors ligne.</li>
+                <li>Orchestration LangGraph avec porte de confiance (refus hors périmètre) et vérification déterministe des citations ; même pipeline exposé en workflow n8n, API FastAPI, déploiement Docker.</li>
+                <li>Qualité du corpus : détection et correction des négations arabes corrompues par l'extraction PDF, qui inversaient le sens des articles ; évaluation outillée de la recherche.</li>
+            </ul>
+        </div>
+
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">Stage IA – Développement d'Agents Intelligents</span>
+                <span class="date">22-07-2025 au 22-08-2025 </span>
+            </div>
+            <div class="company">UM6P/AI Movement Campus Rabat</div>
+            <ul>
+                <li>Conception d'un outil d'IA générative hors ligne pour la génération d'hypothèses de recherche.</li>
+                <li>Mise en place d'un pipeline Multi-Agents avec RAG (Retrieval-Augmented Generation) utilisant ChromaDB.</li>
+                <li>Intégration locale de LLM via Ollama pour garantir la confidentialité des données.</li>
+            </ul>
+        </div>
+
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">PFA – Gestion de Stock & Entreprises</span>
+                <span class="date">04-07-2025</span>
+            </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Développement d'une application web complète pour la gestion des stocks, fournisseurs et commandes.</li>
+                <li>Architecture MVC avec Laravel et React pour une interface dynamique.</li>
+                <li>Automatisation des rapports et suivi des mouvements d'entrées/sorties en temps réel.</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">PFA – Segmentation automatique de tumeurs cérébrales</span>
+                <span class="date">23-06-2026</span>
+            </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Application de deep learning pour le traitement d'images médicales.</li>
+                <li>Développement d'un modèle U-Net entraîné sur le dataset BraTS 2021.</li>
+                <li>Traitement d'images multi-formats (NIfTI, NumPy, standards web), génération de masques de segmentation et d'overlays probabilistes.</li>
+                <li>Faciliter le diagnostic assisté par ordinateur grâce à une interface intuitive et une segmentation précise des zones tumorales.</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">SMA – Mentor Clean Code</span>
+            </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Plateforme d'apprentissage assistée par IA pour la qualité logicielle.</li>
+                <li>Orchestration d'un pipeline multi-agents via n8n.</li>
+                <li>Mise en œuvre de la méthode socratique pour l'accompagnement pédagogique, utilisation de RAG (Retrieval-Augmented Generation) sur le livre Clean Code de R.C. Martin via Qdrant pour des feedbacks contextuels, et analyse automatisée (Clean Code, Performance, Sécurité).</li>
+                <li>Créer un tuteur IA capable de guider les étudiants vers les meilleures pratiques de développement sans fournir de solutions directes.</li>
+            </ul>
+        </div>
+        <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">Deep Learning – Détection de Tumeurs Cérébrales</span>
+            </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Conception et entraînement d'un modèle de réseaux neuronaux convolutifs (CNN) pour la classification automatique d'images IRM.</li>
+                <li>Prétraitement des données médicales (normalisation, augmentation de données) pour améliorer la précision du diagnostic.</li>
+                <li>Classification des images en plusieurs catégories pathologiques avec une analyse des performances (Matrice de confusion, Courbe ROC).</li>
+                <li>Utilisation de frameworks spécialisés pour le Deep Learning (TensorFlow/Keras ou PyTorch).</li>
+            </ul>
+        </div>
+
+        <!-- <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">Développement Mobile – Application de Gestion de Tâches</span>
+                 <!-- <span class="date">[Dates]</span> -->
+            <!-- </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Développement d'une application Android native en Java.</li>
+                <li>Création d'interfaces utilisateurs (XML) et gestion du cycle de vie des activités.</li>
+                <li>Connexion sécurisée à une API REST.</li>
+            </ul>
+        </div> -->
+
+        <!-- <div class="job-item">
+            <div class="job-header">
+                <span class="job-title">Application de Gestion de Boutique (Desktop)</span>
+                <!-- <span class="date">[Dates]</span> -->
+            <!-- </div>
+            <div class="company">Projet Académique</div>
+            <ul>
+                <li>Application complète en Java Swing pour la gestion commerciale (Produits, Clients, Stocks).</li>
+                <li>Gestion des transactions et reporting des ventes.</li>
+            </ul>
+        </div> --> 
+    </section>
+
+    <section>
+        <h2>Formation</h2>
+        <div class="job-header">
+            <span class="job-title">Diplôme d'Ingénieur en Informatique et Réseaux</span>
+            <span class="date">2022-2027</span>
+        </div>
+        <div class="company">Ecole Marocaine des Sciences de l'Ingénieur (EMSI)</div>
+        <br>
+        <div class="job-header">
+            <span class="job-title">Bac scientifique option physique et chimie</span>
+            <span class="date">2021-2022</span>
+        </div>
+        <!--<div class="company">[Nom de l'École]</div> -->
+    </section>
+
+    <section>
+        <h2>Soft Skills</h2>
+        <ul>
+            <li>Résolution de problèmes complexes</li>
+            <li>Veille technologique (IA & Dev)</li>
+            <li>Travail en équipe & Méthodologie Agile</li>
+            <li>Communication technique</li>
+        </ul>
+    </section>
+
+</body>
+</html>
