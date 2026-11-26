@@ -1,7 +1,9 @@
-"""Exporte cv/cv.html en PDF avec Chrome (ou Edge) sans interface.
+"""Exporte le CV ou la lettre de motivation en PDF avec Chrome (ou Edge) sans interface.
 
-Usage : python tools/build_cv.py [sortie.pdf]
-Par défaut : portfolio-html/assets/CV_Doae_Malak_Moumen.pdf
+Usage :
+    python tools/build_cv.py [sortie.pdf]            cv/cv.html -> CV_Doae_Malak_Moumen.pdf
+    python tools/build_cv.py lettre [sortie.pdf]     lettre/lettre.html -> lettre_motivation_Doae_Malak_Moumen.pdf
+Les PDF sont écrits par défaut dans portfolio-html/assets/.
 """
 
 from __future__ import annotations
@@ -12,8 +14,16 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[1]
-SOURCE = RACINE / "cv" / "cv.html"
-SORTIE = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "portfolio-html" / "assets" / "CV_Doae_Malak_Moumen.pdf"
+ASSETS = RACINE / "portfolio-html" / "assets"
+DOCUMENTS = {
+    "cv": (RACINE / "cv" / "cv.html", ASSETS / "CV_Doae_Malak_Moumen.pdf"),
+    "lettre": (RACINE / "lettre" / "lettre.html", ASSETS / "lettre_motivation_Doae_Malak_Moumen.pdf"),
+}
+ARGS = sys.argv[1:]
+DOC = ARGS.pop(0) if ARGS and ARGS[0] in DOCUMENTS else "cv"
+SOURCE, SORTIE = DOCUMENTS[DOC]
+if ARGS:
+    SORTIE = Path(ARGS[0])
 
 NAVIGATEURS = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
