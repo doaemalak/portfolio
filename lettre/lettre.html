@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Lettre de motivation - Doae Malak Moumen</title>
+    <!-- Source de la lettre. Export PDF : python tools/build_cv.py lettre
+         (écrit portfolio-html/assets/lettre_motivation_Doae_Malak_Moumen.pdf) -->
+    <style>
+        @page { size: A4; margin: 46px 56px; }
+        body { font-family: Arial, Helvetica, sans-serif; color: #000; background: #fff; margin: 0;
+               font-size: 10.5pt; line-height: 1.45; }
+        header { border-bottom: 2px solid #000; padding-bottom: 10px; margin-bottom: 18px; }
+        .nom { font-size: 16pt; font-weight: bold; }
+        .sous-titre { color: #222; }
+        header a { color: #000; text-decoration: none; }
+        .date { margin-bottom: 10px; }
+        .objet { font-weight: bold; margin-bottom: 16px; }
+        p { margin: 0 0 11px; text-align: justify; hyphens: auto; }
+        .signature { margin-top: 22px; font-weight: bold; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nom">Doae Malak Moumen</div>
+        <div class="sous-titre">Étudiante ingénieure – Data Science &amp; Intelligence Artificielle</div>
+        <div class="sous-titre">EMSI – École Marocaine des Sciences de l'Ingénieur</div>
+        <div>
+            <a href="mailto:douae.malak05@gmail.com">douae.malak05@gmail.com</a> |
+            <a href="https://www.linkedin.com/in/doae-malak-719298297">LinkedIn</a> |
+            <a href="https://doaemalak.github.io">doaemalak.github.io</a>
+        </div>
+    </header>
+
+    <div class="date">Rabat, le 26 novembre 2026</div>
+    <div class="objet">Objet : Candidature à un stage de fin d'études en Data Science / Intelligence Artificielle</div>
+
+    <p>Madame, Monsieur,</p>
+
+    <p>
+        Étudiante en dernière année du cycle ingénieur en Informatique et Réseaux à l'EMSI, spécialisée en
+        Data Science et Intelligence Artificielle, je vous adresse ma candidature pour un stage de fin d'études
+        au sein de votre entreprise. J'aimerais mettre au service de vos projets une expérience déjà concrète
+        de l'IA générative appliquée à des données réelles, sensibles et exigeantes.
+    </p>
+
+    <p>
+        Lors de mon stage d'été chez BeeNet (juillet – septembre 2026), j'ai conçu Mizan, un
+        assistant juridique marocain qui fonctionne entièrement en local et répond en français comme en arabe
+        sur le Code pénal, le Code de procédure pénale et le Code de la route. J'y ai mis en place une recherche
+        hybride bilingue (vecteurs BGE-M3 dans Qdrant, BM25, reclassement par cross-encodeur), une génération
+        par Qwen 2.5 via Ollama et une orchestration LangGraph dotée d'une porte de confiance : hors de son
+        périmètre, le système refuse de répondre plutôt que d'inventer. Ce projet m'a surtout appris la rigueur
+        de l'évaluation : en comparant deux sources du corpus, j'ai découvert que l'extraction PDF inversait les
+        négations arabes, et donc le sens de certains articles, puis j'ai corrigé et mesuré ce défaut.
+    </p>
+
+    <p>
+        Auparavant, mon stage à l'UM6P / AI Movement (juillet – août 2025) m'avait permis de développer un outil
+        d'IA générative hors ligne pour la génération d'hypothèses de recherche, fondé sur un pipeline
+        multi-agents avec RAG (ChromaDB) et des LLM locaux. Mes projets académiques complètent ce parcours :
+        segmentation de tumeurs cérébrales par U-Net sur BraTS 2021, classification d'IRM par CNN, tuteur
+        multi-agents orchestré avec n8n et application web de gestion de stock en Laravel et React. Cette double
+        compétence, entre modélisation et développement full-stack, me permet de suivre une solution de la donnée
+        jusqu'à son utilisation.
+    </p>
+
+    <p>
+        Habituée au travail en équipe en méthode Agile, j'accorde autant d'importance à la clarté qu'à la
+        technique : documenter mes choix, en expliquer les limites et présenter mes résultats à des
+        interlocuteurs non spécialistes font partie de ma façon de travailler. Je suis également de près les
+        avancées en LLM, en agents et en RAG.
+    </p>
+
+    <p>
+        Je serais ravie d'échanger avec vous lors d'un entretien pour vous présenter mes travaux, dont une
+        démonstration en ligne est disponible sur mon portfolio. Dans l'attente de votre réponse, je vous prie
+        d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+    </p>
+
+    <div class="signature">Doae Malak Moumen</div>
+
+</body>
+</html>
