@@ -7,6 +7,24 @@ const Projects = () => {
       link: 'https://doaemalak.github.io/demo/mizan/',
     },
     {
+      title: "StudyAbroad AI — Chatbot d'études à l'étranger",
+      tech: ['LangGraph', 'FastAPI', 'Next.js', 'Qdrant', 'Ollama', 'n8n'],
+      desc: "Chatbot RAG qui accompagne l'étudiant de l'orientation au visa : 61 sources officielles, recherche hybride, réponses sourcées et datées, feuille de route et simulateur de budget. Veille quotidienne des sources avec n8n. Vidéo de démonstration sur le portfolio.",
+      link: 'https://doaemalak.github.io/#projets',
+    },
+    {
+      title: 'ContentFlow AI — Automatisation de contenus',
+      tech: ['n8n', 'FastAPI', 'Ollama', 'ChromaDB', 'RAG'],
+      desc: "Une idée brute devient trois publications prêtes à valider (LinkedIn, X, Instagram) dans la voix de la marque : RAG sur la charte éditoriale, un agent par réseau, garde-fous vérifiés par code et validation humaine. Démo Python et workflow n8n.",
+      link: 'https://github.com/doaemalak/contentflow-ai',
+    },
+    {
+      title: 'Génération de QCM avec validation automatique',
+      tech: ['Python', 'Qwen3-4B', 'Transformers', 'NLI'],
+      desc: "Un LLM ouvert génère des QCM à partir de supports de cours ; un validateur QA + NLI rejette ceux qui ne sont pas répondables ou ambigus. Évaluation humaine en aveugle et export Moodle. Démo en ligne disponible.",
+      link: 'https://doaemalak.github.io/demo/qcm/',
+    },
+    {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",
