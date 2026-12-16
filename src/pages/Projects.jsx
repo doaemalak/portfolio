@@ -25,6 +25,12 @@ const Projects = () => {
       link: 'https://doaemalak.github.io/demo/qcm/',
     },
     {
+      title: "Prévision de l'attrition télécom (MLOps)",
+      tech: ['MLflow', 'DVC', 'FLAML', 'FastAPI', 'Docker', 'Django', 'Expo'],
+      desc: "Chaîne MLOps complète pour cibler, dans un budget, les clients les plus rentables à retenir : pipeline DVC, registre MLflow (champion / challenger), API dans Docker servie à un site web et une app mobile, surveillance de la dérive. Gain net de 4 958 $ contre 1 633 $ pour un ciblage naïf.",
+      link: 'https://github.com/doaemalak/Pr-vision-de-l-attrition-chez-un-op-rateur-t-l-com',
+    },
+    {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",
