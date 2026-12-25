@@ -31,6 +31,12 @@ const Projects = () => {
       link: 'https://github.com/doaemalak/Pr-vision-de-l-attrition-chez-un-op-rateur-t-l-com',
     },
     {
+      title: 'Barrages du Tensift — Pipeline Big Data avec Spark',
+      tech: ['PySpark', 'Structured Streaming', 'Spark SQL', 'MLlib', 'FastAPI', 'ECharts'],
+      desc: "Suivi des réserves d'eau de cinq barrages de la région de Marrakech (données ouvertes data.gov.ma) : ingestion en flux, couches bronze / silver / gold, analyses Spark SQL et prévision du remplissage à 7 jours avec MLlib, dans une application web interactive. Projet réalisé en binôme. Vidéo de démonstration sur le portfolio.",
+      link: 'https://doaemalak.github.io/#projets',
+    },
+    {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",
