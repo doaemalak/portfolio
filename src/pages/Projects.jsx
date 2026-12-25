@@ -10,13 +10,13 @@ const Projects = () => {
       title: "StudyAbroad AI — Chatbot d'études à l'étranger",
       tech: ['LangGraph', 'FastAPI', 'Next.js', 'Qdrant', 'Ollama', 'n8n'],
       desc: "Chatbot RAG qui accompagne l'étudiant de l'orientation au visa : 61 sources officielles, recherche hybride, réponses sourcées et datées, feuille de route et simulateur de budget. Veille quotidienne des sources avec n8n. Vidéo de démonstration sur le portfolio.",
-      link: 'https://doaemalak.github.io/#projets',
+      link: 'https://doaemalak.github.io/demo/studyabroad/',
     },
     {
       title: 'ContentFlow AI — Automatisation de contenus',
       tech: ['n8n', 'FastAPI', 'Ollama', 'ChromaDB', 'RAG'],
       desc: "Une idée brute devient trois publications prêtes à valider (LinkedIn, X, Instagram) dans la voix de la marque : RAG sur la charte éditoriale, un agent par réseau, garde-fous vérifiés par code et validation humaine. Démo Python et workflow n8n.",
-      link: 'https://github.com/doaemalak/contentflow-ai',
+      link: 'https://doaemalak.github.io/demo/contentflow/',
     },
     {
       title: 'Génération de QCM avec validation automatique',
@@ -28,49 +28,49 @@ const Projects = () => {
       title: "Prévision de l'attrition télécom (MLOps)",
       tech: ['MLflow', 'DVC', 'FLAML', 'FastAPI', 'Docker', 'Django', 'Expo'],
       desc: "Chaîne MLOps complète pour cibler, dans un budget, les clients les plus rentables à retenir : pipeline DVC, registre MLflow (champion / challenger), API dans Docker servie à un site web et une app mobile, surveillance de la dérive. Gain net de 4 958 $ contre 1 633 $ pour un ciblage naïf.",
-      link: 'https://github.com/doaemalak/Pr-vision-de-l-attrition-chez-un-op-rateur-t-l-com',
+      link: 'https://doaemalak.github.io/demo/mlops/',
     },
     {
       title: 'Barrages du Tensift — Pipeline Big Data avec Spark',
       tech: ['PySpark', 'Structured Streaming', 'Spark SQL', 'MLlib', 'FastAPI', 'ECharts'],
-      desc: "Suivi des réserves d'eau de cinq barrages de la région de Marrakech (données ouvertes data.gov.ma) : ingestion en flux, couches bronze / silver / gold, analyses Spark SQL et prévision du remplissage à 7 jours avec MLlib, dans une application web interactive. Projet réalisé en binôme. Vidéo de démonstration sur le portfolio.",
-      link: 'https://doaemalak.github.io/#projets',
+      desc: "Suivi des réserves d'eau de cinq barrages de la région de Marrakech (données ouvertes data.gov.ma) : ingestion en flux, couches bronze / silver / gold, analyses Spark SQL et prévision du remplissage à 7 jours avec MLlib, dans une application web interactive. Projet réalisé en binôme. Démo en ligne disponible.",
+      link: 'https://doaemalak.github.io/demo/barrages/',
     },
     {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",
-      link: 'https://github.com/doaemalak/analyse-de-sentiments-Yelp-Polarity-data-mining-',
+      link: 'https://doaemalak.github.io/demo/yelp/',
     },
     {
       title: 'PFA 1 — Gestion de Stock',
       tech: ['Laravel', 'React', 'MySQL', 'REST API'],
       desc: 'Application web full-stack pour la gestion des stocks, fournisseurs et commandes. Interface React moderne avec backend Laravel et base de données MySQL.',
-      link: 'https://github.com/doaemalak/Gestion-de-stock-pfa1-',
+      link: 'https://doaemalak.github.io/demo/stockify/',
     },
     {
       title: 'PFA 2 — Segmentation de Tumeurs Cérébrales',
       tech: ['Python', 'TensorFlow', 'OpenCV', 'Deep Learning'],
       desc: "Application de segmentation automatique de tumeurs cérébrales par IRM. Modèle U-Net entraîné pour détecter et délimiter les zones tumorales avec précision.",
-      link: 'https://github.com/doaemalak/Application-de-segmentation-de-tumeurs-c-r-brales-pfa2-',
+      link: 'https://doaemalak.github.io/demo/segmentation/',
     },
     {
       title: 'Brain Tumor Detector',
       tech: ['Python', 'CNN', 'Keras', 'Computer Vision'],
       desc: "Détecteur de tumeurs cérébrales basé sur un CNN. Classification binaire d'images IRM pour identifier la présence de tumeurs.",
-      link: 'https://github.com/doaemalak/Brain-Tumor-Detector',
+      link: 'https://doaemalak.github.io/demo/brain-tumor/',
     },
     {
       title: 'Mentor Clean Code (SMA)',
       tech: ['Python', 'Multi-Agents', 'SPADE', 'IA'],
       desc: "Système Multi-Agents pour l'analyse et la correction automatique de code. Les agents collaborent pour détecter les violations de bonnes pratiques.",
-      link: 'https://github.com/doaemalak/mentor-clean-code-sma',
+      link: 'https://doaemalak.github.io/demo/mentor/',
     },
     {
       title: "IA : Générateur d'Hypothèses (RAG)",
       tech: ['Python', 'Ollama', 'ChromaDB', 'LangChain'],
       desc: "Outil d'IA générative hors ligne pour la recherche scientifique. Pipeline Multi-Agents avec RAG pour générer et valider des hypothèses à partir de documents.",
-      link: 'https://github.com/doaemalak',
+      link: 'https://doaemalak.github.io/demo/rag-hypotheses/',
     },
   ];
 
@@ -103,7 +103,7 @@ const Projects = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-accent text-sm font-medium hover:text-accentHover transition-colors"
               >
-                Voir le code
+                Voir la démo
                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
