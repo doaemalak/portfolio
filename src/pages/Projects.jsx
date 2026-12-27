@@ -37,6 +37,12 @@ const Projects = () => {
       link: 'https://doaemalak.github.io/demo/barrages/',
     },
     {
+      title: 'PlaceLibre — Détection de places de parking',
+      tech: ['PyTorch', 'OpenCV', 'ONNX Runtime', 'scikit-learn', 'FastAPI', 'JavaScript'],
+      desc: "À partir d'une photo de caméra, l'application compte les places libres et signale celles où le modèle hésite. CNN entraîné sur PKLot : 99,5 % des places bien reconnues sur 18 journées jamais vues, soit 3,5 fois moins d'erreurs qu'un SVM. API sécurisée et interface web. Démo en ligne disponible.",
+      link: 'https://doaemalak.github.io/demo/placelibre/',
+    },
+    {
       title: 'Analyse Sémantique — Yelp Polarity',
       tech: ['Python', 'NLP', 'Data Mining', 'Scikit-learn'],
       desc: "Pipeline complet d'analyse de sentiments sur le dataset Yelp Polarity : prétraitement textuel, extraction de features TF-IDF, et classification avec plusieurs algorithmes ML.",
